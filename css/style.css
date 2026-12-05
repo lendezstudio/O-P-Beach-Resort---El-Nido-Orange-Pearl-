@@ -251,3 +251,63 @@ fieldset.f-row{margin-bottom:16px}
   .field .date-pair input{font-size:13px;padding:0 2px}
   .footer-bottom p{letter-spacing:.08em}
 }
+
+/* ---------- Desktop horizontal menu (reference style) ---------- */
+.desk-nav{display:none}
+@media (min-width:1100px){
+  .menu-bar{max-width:1320px}
+  .menu-bar-inner,.site-menu{display:none}
+  .desk-nav{display:block;background:#fff}
+  .desk-nav>ul{list-style:none;margin:0;padding:0;height:var(--bar-h);display:flex;justify-content:space-between;align-items:center}
+  .desk-nav li{position:relative}
+  .desk-nav>ul>li>a{display:flex;align-items:center;gap:8px;padding:0 6px;height:var(--bar-h);font:600 17px/1 Raleway,Arial,sans-serif;text-transform:uppercase;color:var(--accent);text-decoration:none;transition:color .2s}
+  .desk-nav>ul>li>a:hover{color:var(--accent-dark);opacity:.8}
+  .desk-nav .caret{width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-3px)}
+  .desk-nav ul ul{list-style:none;margin:0;padding:12px 0;position:absolute;top:100%;left:-14px;min-width:260px;background:#fff;border-top:3px solid var(--accent);box-shadow:0 14px 30px rgba(0,0,0,.12);opacity:0;visibility:hidden;transform:translateY(6px);transition:.22s;z-index:5}
+  .desk-nav .has-sub:hover>ul,.desk-nav .has-sub:focus-within>ul{opacity:1;visibility:visible;transform:none}
+  .desk-nav ul ul a{display:block;padding:9px 22px;font:600 14px/1.4 Raleway,Arial,sans-serif;color:#555;text-decoration:none}
+  .desk-nav ul ul a:hover{color:var(--accent);background:var(--offwhite)}
+  :root{--bar-h:72px}
+}
+
+/* Keep people in frame on wide crops */
+.pos-low{object-position:center 92%}
+.pos-mid-low{object-position:center 70%}
+
+/* ---------- Larger, easier-to-read text ---------- */
+body{font-size:17px;line-height:1.75}
+.block p,.intro p{font-size:18px}
+h1{font-size:38px}
+h2{font-size:40px}
+.story{padding:90px 0}
+.story p{font-size:24px;line-height:1.7}
+.story-sign{font-size:14px!important}
+.room h3{font-size:18px}
+.room .facts,.room .rate{font-size:16px}
+.btn-square{font-size:14px;padding:15px 26px}
+.btn-search,.booking-form .btn-search{font-size:16px}
+.list li{font-size:18px}
+.service-grid h3{font-size:17px}
+.service-grid p{font-size:16px}
+.review blockquote{font-size:18px}
+.review figcaption{font-size:13px}
+.routes h3{font-size:18px}
+.field label,.field .label,fieldset legend,.form-note{font-size:14px}
+.field input,.field select,.field textarea{font-size:16px;height:50px}
+.field .date-pair input{height:47px}
+.checks label{font-size:16px}
+.form-alt{font-size:15px}
+.site-footer{font-size:17px}
+.footer-bottom p{font-size:13px}
+.site-menu a{font-size:16px}
+.book-pill{font-size:16px}
+@media (max-width:980px){h2{font-size:30px}}
+@media (max-width:640px){
+  body,.block p,.intro p,.list li{font-size:16px}
+  h1{font-size:26px}
+  h2{font-size:24px}
+  .story p{font-size:19px}
+  .review blockquote{font-size:16px}
+  .field .date-pair input{font-size:14px}
+  .book-pill{font-size:14px}
+}
