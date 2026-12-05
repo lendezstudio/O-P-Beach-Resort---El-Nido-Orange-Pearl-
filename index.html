@@ -6,7 +6,7 @@
   <title>Orange Pearl Beach Resort | Beachfront Rooms on Marimegmeg Beach, El Nido</title>
   <meta name="description" content="Sea-view rooms on Marimegmeg Beach, El Nido. Sunset dinners on the sand, island and inland tours, transfers and the Las Cabañas zipline nearby. Book on WhatsApp.">
   <link rel="canonical" href="https://lendezstudio.github.io/O-P-Beach-Resort---El-Nido-Orange-Pearl-/">
-  <meta name="theme-color" content="#0f3b4c">
+  <meta name="theme-color" content="#ffffff">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Orange Pearl Beach Resort">
@@ -25,7 +25,7 @@
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Raleway:wght@500;600;700&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="images/hero-sunset.webp">
   <link rel="stylesheet" href="css/style.css">
 
@@ -57,45 +57,51 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- ============ HEADER ============ -->
+  <!-- ============ HEADER: centred mark + MENU bar ============ -->
   <header class="site-header" id="top">
-    <div class="header-inner">
-      <a class="brand" href="#top" aria-label="Orange Pearl Beach Resort, back to top">
-        <span class="brand-name">Orange Pearl</span>
-        <span class="brand-sub">Beach Resort · El Nido</span>
+    <div class="logo-row">
+      <a class="logo-mark" href="#top" aria-label="Orange Pearl Beach Resort, home">
+        <svg viewBox="0 0 120 64" aria-hidden="true">
+          <path d="M60 4v7M36 12l5 5M84 12l-5 5" stroke="#d9622b" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="60" cy="32" r="15" fill="#d9622b"/>
+          <rect x="16" y="33" width="88" height="31" fill="#fff"/>
+          <path d="M22 38h76M34 46h52M46 54h28" stroke="#1d6478" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>
       </a>
-
-      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
-        <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
-        <span class="sr-only">Menu</span>
-      </button>
-
-      <nav class="site-nav" id="site-nav" aria-label="Main">
-        <ul class="nav-list">
+    </div>
+    <div class="menu-bar" id="menu-bar">
+      <div class="menu-bar-inner">
+        <a class="menu-brand" href="#top">Orange Pearl</a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="site-menu">
+          <span class="burger" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="menu-word">Menu</span>
+        </button>
+      </div>
+      <nav class="site-menu" id="site-menu" aria-label="Main">
+        <ul>
+          <li><a href="#top">Home</a></li>
           <li><a href="#beach">The Beach</a></li>
-          <li class="has-sub">
-            <a href="#rooms" aria-haspopup="true">Rooms <span class="caret" aria-hidden="true"></span></a>
-            <ul class="sub-menu">
+          <li class="has-sub"><a href="#rooms">Rooms</a>
+            <ul>
               <li><a href="#room-seaview">Standard Sea View Room</a></li>
               <li><a href="#room-bungalow">Bungalow Sea View</a></li>
               <li><a href="#room-standard">Standard Non Sea View Room</a></li>
               <li><a href="#room-family">Family Standard Room</a></li>
             </ul>
           </li>
-          <li class="has-sub">
-            <a href="#tours" aria-haspopup="true">Tours <span class="caret" aria-hidden="true"></span></a>
-            <ul class="sub-menu">
+          <li class="has-sub"><a href="#tours">Tours</a>
+            <ul>
               <li><a href="#tours">Island Hopping</a></li>
               <li><a href="#tours">Inland &amp; Expedition Tours</a></li>
               <li><a href="#activities">Zipline &amp; Activities</a></li>
-              <li><a href="#services">Transfers &amp; Speedboat</a></li>
             </ul>
           </li>
           <li><a href="#dining">Dining</a></li>
+          <li><a href="#services">Services &amp; Transfers</a></li>
           <li><a href="#gallery">Gallery</a></li>
           <li><a href="#reviews">Reviews</a></li>
           <li><a href="#location">Location</a></li>
-          <li class="nav-cta-item"><a class="btn btn-sun btn-sm" href="#contact">Book Now</a></li>
+          <li><a href="#contact">Contact &amp; Booking</a></li>
         </ul>
       </nav>
     </div>
@@ -103,24 +109,43 @@
 
   <main id="main">
 
-    <!-- ============ HERO ============ -->
-    <section class="hero" aria-label="Welcome">
-      <img class="hero-img" src="images/hero-sunset.webp" alt="The sun setting between two islands in Bacuit Bay, seen from Marimegmeg Beach" width="1920" height="1275" fetchpriority="high">
-      <div class="hero-shade"></div>
-      <div class="hero-content">
-        <p class="eyebrow eyebrow-light">Marimegmeg Beach · El Nido, Palawan</p>
-        <h1>Your room on the beach.<br><em>Sunset included.</em></h1>
-        <p class="hero-lede">Sea-view rooms, dinner on the sand and island tours, all a short tricycle ride from El Nido town.</p>
+    <!-- ============ HERO SLIDER ============ -->
+    <section class="hero" aria-label="Orange Pearl Beach Resort photos">
+      <div class="slides">
+        <img class="slide is-active" src="images/hero-sunset.webp" alt="The sun setting between two islands in Bacuit Bay" width="1920" height="1275" fetchpriority="high">
+        <img class="slide" src="images/resort-from-water.webp" alt="Orange Pearl's white buildings seen from the water at Marimegmeg Beach" width="1400" height="1050" loading="lazy">
+        <img class="slide" src="images/beach-tree-swing.webp" alt="White sand and clear water in front of the resort, with an island offshore" width="1400" height="1050" loading="lazy">
+        <img class="slide" src="images/tour-lagoon-kayak.webp" alt="Kayaks on a turquoise lagoon under limestone cliffs" width="1400" height="1050" loading="lazy">
       </div>
+      <div class="hero-badge">
+        <p class="badge-small">The</p>
+        <p class="badge-name">Orange Pearl</p>
+        <p class="badge-tag">Beach Resort · El Nido</p>
+      </div>
+      <div class="dots" aria-label="Choose photo"></div>
+    </section>
 
-      <form class="booking-bar" id="booking-bar" aria-label="Check availability">
+    <!-- ============ BOOKING FORM ============ -->
+    <section class="booking" aria-labelledby="booking-title">
+      <h2 id="booking-title" class="sr-only">Check availability</h2>
+      <form class="booking-form" id="booking-bar">
         <div class="field">
-          <label for="bb-in">Check-in</label>
-          <input type="date" id="bb-in" name="checkin" required>
+          <label for="bb-room">Room type</label>
+          <select id="bb-room" name="room">
+            <option>Choose a room</option>
+            <option>Standard Sea View Room</option>
+            <option>Bungalow Sea View</option>
+            <option>Standard Non Sea View Room</option>
+            <option>Family Standard Room</option>
+          </select>
         </div>
         <div class="field">
-          <label for="bb-out">Check-out</label>
-          <input type="date" id="bb-out" name="checkout" required>
+          <span class="label">Travel dates</span>
+          <div class="date-pair">
+            <input type="date" id="bb-in" name="checkin" aria-label="Check-in date" required>
+            <span class="arrow" aria-hidden="true">→</span>
+            <input type="date" id="bb-out" name="checkout" aria-label="Check-out date" required>
+          </div>
         </div>
         <div class="field">
           <label for="bb-guests">Guests</label>
@@ -129,305 +154,227 @@
             <option>5 guests</option><option>6 guests</option><option>7 guests</option><option>8 guests</option><option>More than 8</option>
           </select>
         </div>
-        <div class="field">
-          <label for="bb-room">Room type</label>
-          <select id="bb-room" name="room">
-            <option>Any room</option>
-            <option>Standard Sea View Room</option>
-            <option>Bungalow Sea View</option>
-            <option>Standard Non Sea View Room</option>
-            <option>Family Standard Room</option>
-          </select>
-        </div>
-        <button type="submit" class="btn btn-sun">Check Availability</button>
-        <p class="booking-note">Opens WhatsApp with your dates filled in. Prefer email? <a href="#" id="bb-email">Send it by email</a>.</p>
+        <p class="form-note">Check-in 2:00 PM · Check-out 12:00 noon</p>
+        <button type="submit" class="btn-search">Check Availability</button>
+        <p class="form-alt">Opens WhatsApp with your dates filled in. Prefer email? <a href="#" id="bb-email">Send it by email</a>.</p>
       </form>
     </section>
 
     <!-- ============ INTRO ============ -->
-    <section class="intro section" aria-labelledby="intro-title">
-      <div class="container narrow center reveal">
-        <p class="eyebrow">Welcome to Orange Pearl</p>
-        <h2 id="intro-title">On the sand at Marimegmeg Beach</h2>
-        <p class="lead">Orange Pearl sits right on Marimegmeg Beach, the west-facing stretch beside Las Cabañas. The sea is a few steps from your door. Every evening the sun goes down behind the islands of Bacuit Bay, and the whole beach stops to watch.</p>
+    <section class="intro">
+      <div class="wrap center reveal">
+        <h1>Orange Pearl Beach Resort</h1>
+        <p>Orange Pearl sits right on Marimegmeg Beach in El Nido, the west-facing stretch beside Las Cabañas. The sea is a few steps from your door.</p>
+        <p>Every evening the sun goes down behind the islands of Bacuit Bay, and the whole beach stops to watch. Stay in a sea-view room, eat dinner on the sand, and let the front desk sort your island tours, transfers and the zipline down the beach.</p>
       </div>
     </section>
 
     <!-- ============ BEACH & SUNSETS ============ -->
-    <section class="split section" id="beach" aria-labelledby="beach-title">
-      <div class="container split-grid">
-        <div class="split-media reveal">
-          <img src="images/beach-tree-swing.webp" alt="White sand and clear water at Marimegmeg Beach, with a small island offshore" width="1400" height="1050" loading="lazy">
-          <img class="inset" src="images/sunset-beach-crowd.webp" alt="Guests on the sand watching the sun set behind an island" width="1080" height="810" loading="lazy">
-        </div>
-        <div class="split-text reveal">
-          <p class="eyebrow">The beach &amp; the sunset</p>
-          <h2 id="beach-title">Swim in the morning. Watch the sky at five.</h2>
-          <p>The water is right in front of the resort, so a swim is never more than a few steps away. The sand runs south to Las Cabañas for a long walk.</p>
-          <p>Late afternoon, people come down the beach to find a spot for the sunset. You already have one, on your balcony or at a table on the sand.</p>
-        </div>
+    <section class="block alt" id="beach">
+      <div class="wrap reveal">
+        <h2>The Beach &amp; the Sunset: Marimegmeg at Your Door</h2>
+        <p>The water is right in front of the resort, so a swim is never more than a few steps away. The sand runs south to Las Cabañas for a long walk. Late afternoon, people come down the beach to find a spot for the sunset. You already have one, on your balcony or at a table on the sand.</p>
       </div>
+      <img class="bleed" src="images/beach-tree-swing.webp" alt="White sand and clear water at Marimegmeg Beach, with a small island offshore" width="1400" height="1050" loading="lazy">
     </section>
 
     <!-- ============ ROOMS ============ -->
-    <section class="rooms section sand" id="rooms" aria-labelledby="rooms-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">Rooms</p>
-          <h2 id="rooms-title">Rooms facing the bay</h2>
-          <p>Most rooms look out to sea, many with a balcony for the sunset. Rooms are air-conditioned, with hot and cold showers and free Wi-Fi. Pick the room that fits your group and message us for the rate on your dates.</p>
-        </div>
-
-        <div class="room-grid">
-          <article class="room-card reveal" id="room-seaview">
-            <div class="room-img"><img src="images/room-seaview.webp" alt="Bedroom with a queen bed and glass doors opening to a sea-view balcony" width="1000" height="750" loading="lazy"></div>
-            <div class="room-body">
-              <h3>Standard Sea View Room</h3>
-              <ul class="room-facts"><li>Queen bed</li><li>Sea view</li><li>Balcony</li></ul>
-              <p class="room-rate">From <span class="ph">[RATE]</span> / night</p>
-              <a class="btn btn-line" data-wa-room="Standard Sea View Room" href="#contact">Ask for rates</a>
-            </div>
-          </article>
-
-          <article class="room-card reveal" id="room-bungalow">
-            <div class="room-img"><img src="images/room-bungalow.webp" alt="Wooden beach bungalow with a small front porch" width="1000" height="667" loading="lazy"></div>
-            <div class="room-body">
-              <h3>Bungalow Sea View</h3>
-              <ul class="room-facts"><li>12 m²</li><li>Queen bed</li><li>Up to 2 adults</li></ul>
-              <p class="room-rate">From <span class="ph">[RATE]</span> / night</p>
-              <a class="btn btn-line" data-wa-room="Bungalow Sea View" href="#contact">Ask for rates</a>
-            </div>
-          </article>
-
-          <article class="room-card reveal" id="room-standard">
-            <div class="room-img"><img src="images/room-standard.webp" alt="Room with a queen bed, red throw and a tropical leaf mural" width="1000" height="667" loading="lazy"></div>
-            <div class="room-body">
-              <h3>Standard Non Sea View Room</h3>
-              <ul class="room-facts"><li>15 m²</li><li>Queen bed</li><li>Up to 2 adults</li><li>Shared bathroom</li></ul>
-              <p class="room-rate">From <span class="ph">[RATE]</span> / night</p>
-              <a class="btn btn-line" data-wa-room="Standard Non Sea View Room" href="#contact">Ask for rates</a>
-            </div>
-          </article>
-
-          <article class="room-card reveal" id="room-family">
-            <div class="room-img"><img src="images/room-family.webp" alt="Large family room under a pitched roof with several single beds" width="1000" height="750" loading="lazy"></div>
-            <div class="room-body">
-              <h3>Family Standard Room</h3>
-              <ul class="room-facts"><li>50 m²</li><li>8 single beds</li><li>Up to 8 adults</li><li>Ocean view</li></ul>
-              <p class="room-rate">From <span class="ph">[RATE]</span> / night</p>
-              <a class="btn btn-line" data-wa-room="Family Standard Room" href="#contact">Ask for rates</a>
-            </div>
-          </article>
-        </div>
-        <p class="fine center reveal">Check-in from 2:00 PM · Check-out by 12:00 noon · Breakfast: <span class="ph">[BREAKFAST INCLUDED OR ADD-ON PRICE]</span></p>
+    <section class="block alt" id="rooms">
+      <div class="wrap reveal">
+        <h2>Rooms Facing the Bay</h2>
+        <p>Most rooms look out to sea, many with a balcony for the sunset. Rooms are air-conditioned, with hot and cold showers and free Wi-Fi. Pick the room that fits your group and message us for the rate on your dates. Breakfast: <span class="ph">[BREAKFAST INCLUDED OR ADD-ON PRICE]</span></p>
       </div>
+      <div class="wrap wide room-grid">
+        <article class="room reveal" id="room-seaview">
+          <img src="images/room-seaview.webp" alt="Bedroom with a queen bed and glass doors opening to a sea-view balcony" width="1000" height="750" loading="lazy">
+          <div class="room-body">
+            <h3>Standard Sea View Room</h3>
+            <p class="facts">Queen bed · Sea view · Balcony</p>
+            <p class="rate">From <span class="ph">[RATE]</span> / night</p>
+            <a class="btn-square" data-wa-room="Standard Sea View Room" href="#contact">Ask for rates</a>
+          </div>
+        </article>
+        <article class="room reveal" id="room-bungalow">
+          <img src="images/room-bungalow.webp" alt="Wooden beach bungalow with a small front porch" width="1000" height="667" loading="lazy">
+          <div class="room-body">
+            <h3>Bungalow Sea View</h3>
+            <p class="facts">12 m² · Queen bed · Up to 2 adults</p>
+            <p class="rate">From <span class="ph">[RATE]</span> / night</p>
+            <a class="btn-square" data-wa-room="Bungalow Sea View" href="#contact">Ask for rates</a>
+          </div>
+        </article>
+        <article class="room reveal" id="room-standard">
+          <img src="images/room-standard.webp" alt="Room with a queen bed, red throw and a tropical leaf mural" width="1000" height="667" loading="lazy">
+          <div class="room-body">
+            <h3>Standard Non Sea View Room</h3>
+            <p class="facts">15 m² · Queen bed · Up to 2 adults · Shared bathroom</p>
+            <p class="rate">From <span class="ph">[RATE]</span> / night</p>
+            <a class="btn-square" data-wa-room="Standard Non Sea View Room" href="#contact">Ask for rates</a>
+          </div>
+        </article>
+        <article class="room reveal" id="room-family">
+          <img src="images/room-family.webp" alt="Large family room under a pitched roof with several single beds" width="1000" height="750" loading="lazy">
+          <div class="room-body">
+            <h3>Family Standard Room</h3>
+            <p class="facts">50 m² · 8 single beds · Up to 8 adults · Ocean view</p>
+            <p class="rate">From <span class="ph">[RATE]</span> / night</p>
+            <a class="btn-square" data-wa-room="Family Standard Room" href="#contact">Ask for rates</a>
+          </div>
+        </article>
+      </div>
+      <img class="bleed" src="images/room-window-view.webp" alt="Room window framing the islands of Bacuit Bay" width="1200" height="801" loading="lazy">
     </section>
 
     <!-- ============ TOURS ============ -->
-    <section class="split section" id="tours" aria-labelledby="tours-title">
-      <div class="container split-grid reverse">
-        <div class="split-media reveal">
-          <img src="images/tour-lagoon-kayak.webp" alt="A group kayaking across a turquoise lagoon under green limestone cliffs" width="1400" height="1050" loading="lazy">
-          <img class="inset" src="images/tour-boat-lunch.webp" alt="Tour group on a banca boat with a seafood lunch spread" width="1400" height="1050" loading="lazy">
-        </div>
-        <div class="split-text reveal">
-          <p class="eyebrow">Island &amp; inland tours</p>
-          <h2 id="tours-title">Bacuit Bay, one boat ride away</h2>
-          <p>Lagoons, hidden beaches and limestone cliffs are why people come to El Nido. Tell the front desk which tour you want and we will book it for you.</p>
-          <p>Inland and expedition tours cover the mainland side of El Nido, for days when you want a break from the boat.</p>
-          <ul class="tick-list">
-            <li>Island hopping tours <span class="ph">[TOUR NAMES &amp; PRICES]</span></li>
-            <li>Inland &amp; expedition tours <span class="ph">[PRICES]</span></li>
-            <li>Private speedboat trips <span class="ph">[PRICES]</span></li>
-          </ul>
-          <a class="btn btn-sea" data-wa-tour="Island hopping tour" href="#contact">Ask about tours</a>
-        </div>
+    <section class="block alt" id="tours">
+      <div class="wrap reveal">
+        <h2>Island &amp; Inland Tours: Bacuit Bay, One Boat Ride Away</h2>
+        <p>Lagoons, hidden beaches and limestone cliffs are why people come to El Nido. Tell the front desk which tour you want and we will book it for you. Inland and expedition tours cover the mainland side of El Nido, for days when you want a break from the boat.</p>
+        <ul class="list">
+          <li>Island hopping tours <span class="ph">[TOUR NAMES &amp; PRICES]</span></li>
+          <li>Inland &amp; expedition tours <span class="ph">[PRICES]</span></li>
+          <li>Private speedboat trips <span class="ph">[PRICES]</span></li>
+        </ul>
+        <p class="center"><a class="btn-square" data-wa-tour="1" href="#contact">Ask about tours</a></p>
       </div>
+      <img class="bleed" src="images/tour-lagoon-kayak.webp" alt="A group kayaking across a turquoise lagoon under green limestone cliffs" width="1400" height="1050" loading="lazy">
     </section>
 
     <!-- ============ ZIPLINE & ACTIVITIES ============ -->
-    <section class="split section sand" id="activities" aria-labelledby="act-title">
-      <div class="container split-grid">
-        <div class="split-media reveal">
-          <!-- PHOTO NEEDED: zipline. Using a beach photo until the owner sends one. -->
-          <img src="images/beach-palms.webp" alt="Palm trees leaning over the sand toward a small green island" width="1200" height="900" loading="lazy">
-        </div>
-        <div class="split-text reveal">
-          <p class="eyebrow">Zipline &amp; activities</p>
-          <h2 id="act-title">Fly over the water, then come back for a swim</h2>
-          <p>The zipline at Las Cabañas is just down the beach. <span class="ph">[CONFIRM: walking time, operator and ticket price]</span></p>
-          <p>The front desk can also set you up for snorkeling, fishing and hiking, a traditional massage, or a motorbike for the day.</p>
-          <ul class="tick-list">
-            <li>Las Cabañas zipline</li>
-            <li>Snorkeling, fishing &amp; hiking</li>
-            <li>Traditional massage</li>
-            <li>Motorbike rental</li>
-          </ul>
-        </div>
+    <section class="block alt" id="activities">
+      <div class="wrap reveal">
+        <h2>Zipline &amp; Activities on the Beach</h2>
+        <p>The zipline at Las Cabañas is just down the beach. <span class="ph">[CONFIRM: walking time, operator and ticket price]</span> The front desk can also set you up for snorkeling, fishing and hiking, a traditional massage, or a motorbike for the day.</p>
       </div>
+      <!-- PHOTO NEEDED: zipline. Using a beach photo until the owner sends one. -->
+      <img class="bleed" src="images/beach-palms.webp" alt="Palm trees leaning over the sand toward a small green island" width="1200" height="900" loading="lazy">
     </section>
 
     <!-- ============ DINING ============ -->
-    <section class="split section" id="dining" aria-labelledby="dining-title">
-      <div class="container split-grid reverse">
-        <div class="split-media reveal">
-          <img src="images/dinner-cabanas-dusk.webp" alt="Dinner tables under white cabanas on the sand at dusk, lit by torches" width="1080" height="808" loading="lazy">
-          <img class="inset" src="images/seafood-platter.webp" alt="Grilled seafood platter with cocktails" width="1080" height="1336" loading="lazy">
-        </div>
-        <div class="split-text reveal">
-          <p class="eyebrow">Food &amp; dining</p>
-          <h2 id="dining-title">Dinner on the sand</h2>
-          <p>As the sun goes down, tables go out onto the beach under white cabanas and string lights. The table buffet is ₱599 per person, with grilled seafood and meats straight off the barbecue.</p>
-          <p>The restaurant serves Filipino and international dishes. Ask the bar for a mango daiquiri at happy hour. Guests keep writing about it.</p>
-          <a class="btn btn-sea" data-wa-dine="1" href="#contact">Reserve a beach table</a>
-        </div>
+    <section class="block alt" id="dining">
+      <div class="wrap reveal">
+        <h2>Dinner on the Sand</h2>
+        <p>As the sun goes down, tables go out onto the beach under white cabanas and string lights. The table buffet is ₱599 per person, with grilled seafood and meats straight off the barbecue. The restaurant serves Filipino and international dishes. Ask the bar for a mango daiquiri at happy hour. Guests keep writing about it.</p>
+        <p class="center"><a class="btn-square" data-wa-dine="1" href="#contact">Reserve a beach table</a></p>
+      </div>
+      <div class="bleed-pair">
+        <img src="images/dinner-cabanas-dusk.webp" alt="Dinner tables under white cabanas on the sand at dusk" width="1080" height="808" loading="lazy">
+        <img src="images/seafood-platter.webp" alt="Grilled seafood platter with cocktails" width="1080" height="1336" loading="lazy">
       </div>
     </section>
 
     <!-- ============ SERVICES ============ -->
-    <section class="services section dark" id="services" aria-labelledby="services-title">
-      <div class="container">
-        <div class="section-head light reveal">
-          <p class="eyebrow eyebrow-light">Services</p>
-          <h2 id="services-title">Sorted from the front desk</h2>
-          <p>Arriving, leaving, exploring or celebrating, just tell us what you need.</p>
-        </div>
-        <div class="services-layout">
-          <ul class="service-list reveal">
-            <li><h3>Island &amp; inland tours</h3><p>Island hopping around Bacuit Bay and inland trips on the mainland, booked for you.</p></li>
-            <li><h3>Van transfers</h3><p>Private or shared, to and from the airport, the bus terminal and the port.</p></li>
-            <li><h3>Speedboat</h3><p>Private or shared trips around the bay.</p></li>
-            <li><h3>Motorbike rental</h3><p>Explore Corong-Corong and beyond at your own pace.</p></li>
-            <li><h3>Beach weddings &amp; proposals</h3><p>Ceremonies and dinners set up right on the sand.</p></li>
-            <li><h3>Events</h3><p>Team building, birthdays and honeymoons.</p></li>
-          </ul>
-          <div class="services-media reveal">
-            <img src="images/beach-wedding.webp" alt="A beach wedding ceremony on the sand at golden hour" width="1400" height="933" loading="lazy">
-            <img src="images/speedboat.webp" alt="White speedboat anchored off an island in Bacuit Bay" width="1080" height="511" loading="lazy">
-          </div>
-        </div>
+    <section class="block alt" id="services">
+      <div class="wrap reveal">
+        <h2>Services, Transfers &amp; Celebrations</h2>
+        <p>Arriving, leaving, exploring or celebrating, just tell the front desk what you need.</p>
+        <ul class="service-grid">
+          <li><h3>Island &amp; inland tours</h3><p>Island hopping around Bacuit Bay and inland trips on the mainland, booked for you.</p></li>
+          <li><h3>Van transfers</h3><p>Private or shared, to and from the airport, the bus terminal and the port.</p></li>
+          <li><h3>Speedboat</h3><p>Private or shared trips around the bay.</p></li>
+          <li><h3>Motorbike rental</h3><p>Explore Corong-Corong and beyond at your own pace.</p></li>
+          <li><h3>Beach weddings &amp; proposals</h3><p>Ceremonies and dinners set up right on the sand.</p></li>
+          <li><h3>Events</h3><p>Team building, birthdays and honeymoons.</p></li>
+        </ul>
       </div>
+      <img class="bleed" src="images/beach-wedding.webp" alt="A beach wedding ceremony on the sand at golden hour" width="1400" height="933" loading="lazy">
     </section>
 
     <!-- ============ STORY ============ -->
-    <section class="story section" aria-labelledby="story-title">
-      <div class="container narrow center reveal">
-        <p class="eyebrow">Our story</p>
-        <h2 id="story-title" class="sr-only">Our story</h2>
-        <blockquote class="story-text">
-          <p><span class="ph">[OWNER STORY: ask the owner who started Orange Pearl, when, and why they chose Marimegmeg Beach. Two or three short sentences, in their own words.]</span></p>
-        </blockquote>
+    <section class="story">
+      <div class="wrap narrow center reveal">
+        <h2 class="sr-only">Our story</h2>
+        <p><span class="ph">[OWNER STORY: ask the owner who started Orange Pearl, when, and why they chose Marimegmeg Beach. Two or three short sentences, in their own words.]</span></p>
         <p class="story-sign">The Orange Pearl family</p>
       </div>
     </section>
 
     <!-- ============ GALLERY ============ -->
-    <section class="gallery section sand" id="gallery" aria-labelledby="gallery-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">Gallery</p>
-          <h2 id="gallery-title">A look around</h2>
-        </div>
-        <div class="gallery-grid">
-          <button class="g-item g-wide" data-full="images/resort-from-water.webp"><img src="images/resort-from-water.webp" alt="Orange Pearl's white buildings seen from the water" loading="lazy" width="1400" height="1050"></button>
-          <button class="g-item g-tall" data-full="images/cabana-sunset.webp"><img src="images/cabana-sunset.webp" alt="Beach cabanas at sunset" loading="lazy" width="1200" height="1600"></button>
-          <button class="g-item" data-full="images/balcony-walkway.webp"><img src="images/balcony-walkway.webp" alt="Balcony walkway overlooking the sea and an island" loading="lazy" width="1200" height="900"></button>
-          <button class="g-item" data-full="images/cocktails.webp"><img src="images/cocktails.webp" alt="A red and a green cocktail at the bar" loading="lazy" width="1080" height="1440"></button>
-          <button class="g-item" data-full="images/resort-night.webp"><img src="images/resort-night.webp" alt="The resort lit up at night on the beach" loading="lazy" width="1400" height="1050"></button>
-          <button class="g-item g-tall" data-full="images/beachfront-night.webp"><img src="images/beachfront-night.webp" alt="Beachfront restaurant tables at night" loading="lazy" width="1200" height="1600"></button>
-          <button class="g-item" data-full="images/beach-cottage-view.webp"><img src="images/beach-cottage-view.webp" alt="View of the islands through a cottage porch" loading="lazy" width="1400" height="1050"></button>
-          <button class="g-item" data-full="images/cabana-table.webp"><img src="images/cabana-table.webp" alt="A private dinner table under a white cabana facing the bay" loading="lazy" width="1080" height="905"></button>
-          <button class="g-item g-wide" data-full="images/beach-calm-morning.webp"><img src="images/beach-calm-morning.webp" alt="Calm morning water and limestone islands" loading="lazy" width="1080" height="810"></button>
-          <button class="g-item" data-full="images/room-window-view.webp"><img src="images/room-window-view.webp" alt="Room window framing the islands of Bacuit Bay" loading="lazy" width="1200" height="801"></button>
-          <button class="g-item" data-full="images/bar-stools-view.webp"><img src="images/bar-stools-view.webp" alt="Bar stools facing the beach and the sea" loading="lazy" width="1200" height="800"></button>
-          <button class="g-item" data-full="images/boat-on-shore.webp"><img src="images/boat-on-shore.webp" alt="A boat resting in the shallows" loading="lazy" width="1400" height="1050"></button>
-        </div>
+    <section class="block" id="gallery">
+      <div class="wrap reveal">
+        <h2>Gallery</h2>
+      </div>
+      <div class="gallery-grid">
+        <button class="g-item" data-full="images/resort-from-water.webp"><img src="images/resort-from-water.webp" alt="Orange Pearl's white buildings seen from the water" loading="lazy" width="1400" height="1050"></button>
+        <button class="g-item" data-full="images/cabana-sunset.webp"><img src="images/cabana-sunset.webp" alt="Beach cabanas at sunset" loading="lazy" width="1200" height="1600"></button>
+        <button class="g-item" data-full="images/balcony-walkway.webp"><img src="images/balcony-walkway.webp" alt="Balcony walkway overlooking the sea and an island" loading="lazy" width="1200" height="900"></button>
+        <button class="g-item" data-full="images/cocktails.webp"><img src="images/cocktails.webp" alt="A red and a green cocktail at the bar" loading="lazy" width="1080" height="1440"></button>
+        <button class="g-item" data-full="images/resort-night.webp"><img src="images/resort-night.webp" alt="The resort lit up at night on the beach" loading="lazy" width="1400" height="1050"></button>
+        <button class="g-item" data-full="images/beachfront-night.webp"><img src="images/beachfront-night.webp" alt="Beachfront restaurant tables at night" loading="lazy" width="1200" height="1600"></button>
+        <button class="g-item" data-full="images/beach-cottage-view.webp"><img src="images/beach-cottage-view.webp" alt="View of the islands through a cottage porch" loading="lazy" width="1400" height="1050"></button>
+        <button class="g-item" data-full="images/cabana-table.webp"><img src="images/cabana-table.webp" alt="A private dinner table under a white cabana facing the bay" loading="lazy" width="1080" height="905"></button>
+        <button class="g-item" data-full="images/sunset-beach-crowd.webp"><img src="images/sunset-beach-crowd.webp" alt="Guests on the sand watching the sun set behind an island" loading="lazy" width="1080" height="810"></button>
+        <button class="g-item" data-full="images/bar-stools-view.webp"><img src="images/bar-stools-view.webp" alt="Bar stools facing the beach and the sea" loading="lazy" width="1200" height="800"></button>
+        <button class="g-item" data-full="images/speedboat.webp"><img src="images/speedboat.webp" alt="White speedboat anchored off an island" loading="lazy" width="1080" height="511"></button>
+        <button class="g-item" data-full="images/tour-boat-lunch.webp"><img src="images/tour-boat-lunch.webp" alt="Tour group on a banca boat with a seafood lunch" loading="lazy" width="1400" height="1050"></button>
       </div>
     </section>
 
     <!-- ============ REVIEWS ============ -->
-    <section class="reviews section" id="reviews" aria-labelledby="reviews-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">Reviews</p>
-          <h2 id="reviews-title">What guests say</h2>
-        </div>
-        <div class="review-grid">
-          <figure class="review reveal">
-            <blockquote>“The views from the hotel are simply breathtaking, especially during sunrise and sunset… a special shoutout goes to the manager, Gigi, who was especially accommodating.”</blockquote>
-            <figcaption><strong>Joezer Mendoza</strong><span>Google review</span></figcaption>
-          </figure>
-          <figure class="review reveal">
-            <blockquote>“Excellent hotel in a wonderful location! The view from the hotel is amazing, the rooms are spacious, comfortable bed, good shower.”</blockquote>
-            <figcaption><strong>Aviv Tomer</strong><span>Google review</span></figcaption>
-          </figure>
-          <figure class="review reveal">
-            <blockquote>“Best place, right on the beach. Food was very good… and staff top! A very nice surprise find!”</blockquote>
-            <figcaption><strong>Heléna Csomoss</strong><span>Google review</span></figcaption>
-          </figure>
-          <figure class="review reveal">
-            <blockquote>“One of the unexpected highlights? Their Strawberry Daiquiri… A huge shoutout to Lance, the bartender.”</blockquote>
-            <figcaption><strong>Fran Eva Marie de la Cruz</strong><span>Google review</span></figcaption>
-          </figure>
-          <figure class="review reveal">
-            <blockquote>“We are very satisfied with the service, and the place is amazing… The food was also delicious, and everyone was friendly and accommodating.”</blockquote>
-            <figcaption><strong>Jamie Lyn Guinto</strong><span>Google review</span></figcaption>
-          </figure>
-          <figure class="review reveal">
-            <blockquote>“The tricycle dropped us at mcdonalds and we contacted the hotel for a porter for our luggages and they fetched us… The staff is very nice and accomodating.”</blockquote>
-            <figcaption><strong>Crystal Lair PH</strong><span>Google review</span></figcaption>
-          </figure>
-        </div>
+    <section class="block alt" id="reviews">
+      <div class="wrap reveal">
+        <h2>What Our Guests Say</h2>
+      </div>
+      <div class="wrap wide review-grid">
+        <figure class="review reveal">
+          <blockquote>“The views from the hotel are simply breathtaking, especially during sunrise and sunset… a special shoutout goes to the manager, Gigi, who was especially accommodating.”</blockquote>
+          <figcaption>Joezer Mendoza · Google review</figcaption>
+        </figure>
+        <figure class="review reveal">
+          <blockquote>“Excellent hotel in a wonderful location! The view from the hotel is amazing, the rooms are spacious, comfortable bed, good shower.”</blockquote>
+          <figcaption>Aviv Tomer · Google review</figcaption>
+        </figure>
+        <figure class="review reveal">
+          <blockquote>“Best place, right on the beach. Food was very good… and staff top! A very nice surprise find!”</blockquote>
+          <figcaption>Heléna Csomoss · Google review</figcaption>
+        </figure>
+        <figure class="review reveal">
+          <blockquote>“One of the unexpected highlights? Their Strawberry Daiquiri… A huge shoutout to Lance, the bartender.”</blockquote>
+          <figcaption>Fran Eva Marie de la Cruz · Google review</figcaption>
+        </figure>
+        <figure class="review reveal">
+          <blockquote>“We are very satisfied with the service, and the place is amazing… The food was also delicious, and everyone was friendly and accommodating.”</blockquote>
+          <figcaption>Jamie Lyn Guinto · Google review</figcaption>
+        </figure>
+        <figure class="review reveal">
+          <blockquote>“The tricycle dropped us at mcdonalds and we contacted the hotel for a porter for our luggages and they fetched us… The staff is very nice and accomodating.”</blockquote>
+          <figcaption>Crystal Lair PH · Google review</figcaption>
+        </figure>
       </div>
     </section>
 
     <!-- ============ LOCATION ============ -->
-    <section class="location section sand" id="location" aria-labelledby="loc-title">
-      <div class="container loc-grid">
-        <div class="loc-text reveal">
-          <p class="eyebrow">Location</p>
-          <h2 id="loc-title">Getting here</h2>
-          <address>Sitio Pacalsada, Marimegmeg Beach<br>Brgy. Corong-Corong, El Nido, Palawan 5313</address>
-          <div class="route">
+    <section class="block" id="location">
+      <div class="wrap reveal">
+        <h2>Location &amp; Getting Here</h2>
+        <p class="center"><strong>Sitio Pacalsada, Marimegmeg Beach, Brgy. Corong-Corong, El Nido, Palawan 5313</strong></p>
+        <div class="routes">
+          <div>
             <h3>From El Nido town</h3>
             <p>We are about 3 km south of the El Nido bus terminal. Take a tricycle and ask for the McDonald's on the main road. Message us when you arrive and a porter will meet you for your bags. From there it is a 5–7 minute walk down to the beach.</p>
           </div>
-          <div class="route">
+          <div>
             <h3>From El Nido Airport</h3>
             <p>The airport is about 7 km away by tricycle or van. We can arrange a private or shared van transfer. <span class="ph">[TRANSFER PRICE]</span></p>
           </div>
-          <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=11.145321,119.3951879" target="_blank" rel="noopener">Get directions</a>
         </div>
-        <div class="map-wrap reveal">
-          <iframe title="Map showing Orange Pearl Beach Resort on Marimegmeg Beach, El Nido" src="https://maps.google.com/maps?q=11.145321,119.3951879&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-        </div>
+        <p class="center"><a class="btn-square" href="https://www.google.com/maps/dir/?api=1&amp;destination=11.145321,119.3951879" target="_blank" rel="noopener">Get directions</a></p>
+      </div>
+      <div class="map-bleed">
+        <iframe title="Map showing Orange Pearl Beach Resort on Marimegmeg Beach, El Nido" src="https://maps.google.com/maps?q=11.145321,119.3951879&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
     </section>
 
     <!-- ============ CONTACT ============ -->
-    <section class="contact section" id="contact" aria-labelledby="contact-title">
-      <div class="container contact-grid">
-        <div class="contact-text reveal">
-          <p class="eyebrow">Book your stay</p>
-          <h2 id="contact-title">Send us your dates</h2>
-          <p>Fill this in and it opens WhatsApp with your message ready to send. We reply with availability and rates for your dates. Email works too.</p>
-          <ul class="contact-list">
-            <li><span>WhatsApp / Viber</span><a href="https://wa.me/639985388230" target="_blank" rel="noopener">0998 538 8230</a></li>
-            <li><span>Email</span><a href="mailto:rovie_matt@yahoo.com">rovie_matt@yahoo.com</a></li>
-            <li><span>Facebook</span><a href="https://www.facebook.com/profile.php?id=100057142193693" target="_blank" rel="noopener">O P Beach Resort - El Nido</a></li>
-          </ul>
-        </div>
-
+    <section class="block alt" id="contact">
+      <div class="wrap reveal">
+        <h2>Send an Inquiry</h2>
+        <p class="center">Fill this in and it opens WhatsApp with your message ready to send. We reply with availability and rates for your dates. Email works too.</p>
+      </div>
+      <div class="wrap">
         <form class="inquiry reveal" id="inquiry" novalidate>
-          <div class="f-row">
+          <div class="f-row two">
             <div class="field"><label for="iq-name">Your name</label><input id="iq-name" name="name" autocomplete="name" required></div>
-          </div>
-          <div class="f-row two">
-            <div class="field"><label for="iq-in">Check-in</label><input type="date" id="iq-in" name="checkin"></div>
-            <div class="field"><label for="iq-out">Check-out</label><input type="date" id="iq-out" name="checkout"></div>
-          </div>
-          <div class="f-row two">
-            <div class="field"><label for="iq-guests">Guests</label><input type="number" id="iq-guests" name="guests" min="1" max="40" value="2"></div>
             <div class="field"><label for="iq-room">Room</label>
               <select id="iq-room" name="room">
                 <option>Any room</option>
@@ -437,6 +384,11 @@
                 <option>Family Standard Room</option>
               </select>
             </div>
+          </div>
+          <div class="f-row three">
+            <div class="field"><label for="iq-in">Check-in</label><input type="date" id="iq-in" name="checkin"></div>
+            <div class="field"><label for="iq-out">Check-out</label><input type="date" id="iq-out" name="checkout"></div>
+            <div class="field"><label for="iq-guests">Guests</label><input type="number" id="iq-guests" name="guests" min="1" max="40" value="2"></div>
           </div>
           <fieldset class="f-row">
             <legend>Tours &amp; extras (optional)</legend>
@@ -454,8 +406,8 @@
           </div>
           <p class="form-error" id="iq-error" role="alert" hidden>Please add your name so we know who we are talking to.</p>
           <div class="f-actions">
-            <button type="submit" class="btn btn-sun">Send on WhatsApp</button>
-            <button type="button" class="btn btn-line" id="iq-email">Send by email</button>
+            <button type="submit" class="btn-search">Send on WhatsApp</button>
+            <button type="button" class="btn-square" id="iq-email">Send by email</button>
           </div>
         </form>
       </div>
@@ -464,45 +416,37 @@
 
   <!-- ============ FOOTER ============ -->
   <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <p class="brand-name foot">Orange Pearl</p>
-        <p class="brand-sub foot">Beach Resort · El Nido</p>
-        <address>Sitio Pacalsada, Marimegmeg Beach<br>Brgy. Corong-Corong, El Nido<br>Palawan 5313, Philippines</address>
+    <div class="wrap footer-main">
+      <div class="footer-logo">
+        <p class="f-small">The</p>
+        <p class="f-name">Orange Pearl</p>
+        <p class="f-tag">Beach Resort · El Nido</p>
       </div>
-      <div>
-        <h3>Contact</h3>
-        <ul>
-          <li><a href="tel:+639985388230">0998 538 8230</a></li>
-          <li><a href="https://wa.me/639985388230" target="_blank" rel="noopener">WhatsApp</a></li>
-          <li><a href="mailto:rovie_matt@yahoo.com">rovie_matt@yahoo.com</a></li>
-          <li><a href="https://www.facebook.com/profile.php?id=100057142193693" target="_blank" rel="noopener">Facebook</a></li>
-        </ul>
+      <ul class="f-contact">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>Sitio Pacalsada, Marimegmeg Beach, Brgy. Corong-Corong, El Nido, Palawan 5313</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.2.2 2.5.6 3.6a1 1 0 0 1-.3 1z"/></svg><a href="tel:+639985388230">0998 538 8230</a></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg><a href="mailto:rovie_matt@yahoo.com">rovie_matt@yahoo.com</a></li>
+        <li class="chev"><a href="#rooms">Rooms &amp; Rates</a></li>
+        <li class="chev"><a href="#contact">Send an Inquiry</a></li>
+        <li class="chev"><a href="#location">Location &amp; Directions</a></li>
+      </ul>
+      <div class="f-social">
+        <a href="https://www.facebook.com/profile.php?id=100057142193693" target="_blank" rel="noopener" aria-label="Orange Pearl on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8V6.3c0-.8.2-1.3 1.4-1.3H17V2h-2.6C11.3 2 10.5 3.8 10.5 6.1V8H8v3h2.5v11H14V11h2.7l.4-3z"/></svg></a>
+        <a href="https://wa.me/639985388230" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.6 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg></a>
+        <a href="mailto:rovie_matt@yahoo.com" aria-label="Email Orange Pearl"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg></a>
       </div>
-      <div>
-        <h3>Explore</h3>
-        <ul>
-          <li><a href="#rooms">Rooms</a></li>
-          <li><a href="#tours">Tours</a></li>
-          <li><a href="#dining">Dining</a></li>
-          <li><a href="#location">Location</a></li>
-        </ul>
-      </div>
-      <div class="footer-cta">
-        <p>Check-in 2:00 PM<br>Check-out 12:00 noon</p>
-        <a class="btn btn-sun" href="#contact">Book Now</a>
-      </div>
+      <p class="f-book"><a class="btn-search" href="#contact">Book Now</a></p>
     </div>
-    <div class="container footer-bottom">
-      <p>© <span id="year">2026</span> Orange Pearl Beach Resort, El Nido</p>
-      <p>Designed by <a href="https://lendezstudio.com" target="_blank" rel="noopener">Lendez Studio</a></p>
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> Orange Pearl Beach Resort El Nido · All rights reserved | Designed by <a href="https://lendezstudio.com" target="_blank" rel="noopener">Lendez Studio</a></p>
     </div>
   </footer>
 
-  <!-- Floating WhatsApp -->
+  <!-- Floating buttons -->
   <a class="wa-float" href="https://wa.me/639985388230?text=Hi%20Orange%20Pearl!%20I'd%20like%20to%20ask%20about%20a%20stay." target="_blank" rel="noopener" aria-label="Chat with Orange Pearl on WhatsApp">
     <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.6 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg>
   </a>
+  <a class="book-pill" href="#contact">Book Now</a>
 
   <!-- Lightbox -->
   <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
